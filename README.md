@@ -2,7 +2,7 @@
   <img src="https://avatars.githubusercontent.com/u/194574362?v=4" alt="Lin Zihan" width="120" height="120" style="border-radius: 50%;" />
 </p>
 
-<div align="center"><strong>Lin Zihan</strong></div>
+<h1 align="center"><strong>Lin Zihan</strong></h1>
 
 <div align="center"><strong>CS @ City University of Hong Kong (Dongguan)</strong> | Class of 2028</div>
 
