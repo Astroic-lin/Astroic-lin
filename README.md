@@ -18,9 +18,7 @@ I'm a junior CS student working at the intersection of **multimodal AI** and **h
 - 🔭 **Interests**: AI + Healthcare | Multimodal Large Language Models | Computer Vision
 - 🧪 **Research**: Multimodal LLM-assisted medical diagnosis
 - 🛠️ **Projects**: Developing personal projects with multimodal techniques
-- 🏆 **Competitions**:
- - CityU Smart Car Design & Innovation Challenge — **1st Prize**  
- - Chenchuang Cup Innovation & Entrepreneurship Competition — **3rd Prize**
+- 🏆 **Competitions**:<br>&emsp;&emsp;CityU Smart Car Design & Innovation Challenge — **1st Prize**<br>&emsp;&emsp;Chenchuang Cup Innovation & Entrepreneurship Competition — **3rd Prize**
 - 📜 **Certifications**: Tencent Cloud Certification | Generative AI Vocational Skill Certification
 
 ---
