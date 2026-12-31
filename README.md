@@ -58,8 +58,8 @@ I'm a junior CS student working at the intersection of **multimodal AI** and **h
 
 ### GitHub Stats
 
-![GitHub Stats](https://github-readme-stats-extended.vercel.app/api?username=Astroic-lin&show_icons=true&theme=default&hide_border=true&count_private=true&hide_rank=true&width=400&height=170)
-![Top Languages](https://github-readme-stats-extended.vercel.app/api/top-langs/?username=Astroic-lin&layout=compact&theme=default&hide_border=true&width=400&height=170)
+![GitHub Stats](https://github-readme-stats-extended.vercel.app/api?username=Astroic-lin&show_icons=true&theme=default&hide_border=true&count_private=true&hide_rank=true&width=400&height=200)
+![Top Languages](https://github-readme-stats-extended.vercel.app/api/top-langs/?username=Astroic-lin&layout=compact&theme=default&hide_border=true&width=400&height=200)
 
 ---
 
