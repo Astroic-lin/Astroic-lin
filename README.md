@@ -2,11 +2,11 @@
   <img src="https://avatars.githubusercontent.com/u/194574362?v=4" alt="Lin Zihan" width="120" height="120" style="border-radius: 50%;" />
 </p>
 
-<p style="text.align:center;">**Lin Zihan**</p>
+<div align="center">**Lin Zihan**</div>
 
-<p style="text.align:center;">**CS @ City University of Hong Kong (Dongguan)** · Class of 2028</p>
+<div align="center">**CS @ City University of Hong Kong (Dongguan)** · Class of 2028</div>
 
-<p style="text.align:center;">*Multimodal Project Developer · AI + Healthcare Researcher*</p>
+<div align="center">*Multimodal Project Developer · AI + Healthcare Researcher*</div>
 
 ---
 
@@ -15,10 +15,10 @@
 I'm a junior CS student working at the intersection of **multimodal AI** and **healthcare**. I turn research ideas into working systems — from disease progression modeling to computer vision pipelines — and build multimodal projects on the side.
 
 - 🎓 **Status**: Junior CS student @ CityU-DG
-- 🔭 **Interests**: AI + Healthcare · Multimodal Large Language Models · Computer Vision
+- 🔭 **Interests**: AI + Healthcare | Multimodal Large Language Models | Computer Vision
 - 🧪 **Research**: Multimodal LLM-assisted medical diagnosis
 - 🛠️ **Projects**: Developing personal projects with multimodal techniques
-- 🏆 **Competitions**: CityU Smart Car Design & Innovation Challenge — **1st Prize**
+- 🏆 **Competitions**: CityU Smart Car Design & Innovation Challenge — **1st Prize**  
                       | Chuangcheng Cup Innovation & Entrepreneurship Competition — **3rd Prize**
 - 📜 **Certifications**: Tencent Cloud Certification | Generative AI Vocational Skill Certification
 
