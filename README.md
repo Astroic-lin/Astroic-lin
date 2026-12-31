@@ -7,6 +7,7 @@
 <div align="center"><strong>CS @ City University of Hong Kong (Dongguan)</strong> | Class of 2028</div>
 
 <div align="center"><em>Multimodal Project Developer · AI + Healthcare Researcher</em></div>
+
 ---
 
 ### About Me
