@@ -2,11 +2,17 @@
   <img src="https://avatars.githubusercontent.com/u/194574362?v=4" alt="Lin Zihan" width="120" height="120" style="border-radius: 50%;" />
 </p>
 
-<div align="center">**Lin Zihan**</div>
+<div align="center">
+  **Lin Zihan**
+</div>
 
-<div align="center">**CS @ City University of Hong Kong (Dongguan)** · Class of 2028</div>
+<div align="center">
+  **CS @ City University of Hong Kong (Dongguan)** · Class of 2028
+</div>
 
-<div align="center">*Multimodal Project Developer · AI + Healthcare Researcher*</div>
+<div align="center">
+  *Multimodal Project Developer · AI + Healthcare Researcher*
+</div>
 
 ---
 
